@@ -1,0 +1,11 @@
+{
+  "id": "tyh050828.boss_pack",
+  "name": "27 Boss 扩展合集（ERTE + TheAgeOfNight）",
+  "description": "【工坊暂时玩不了，请点击右下角「主页 ↗」下载完整版！】全部新增 Boss 含大量模型、动作与音效文件且需覆盖主程序，受工坊 256MB 体积与 plugins/ 目录限制无法直接安装。请前往主页下载完整原生补丁包一键安装：收录 ERTE（13 只）+ TheAgeOfNight（14 组）共 27 场跨界 Boss 战（纯 2.6.0 正式版 v145 原版 7 职业基底，可自由搭配工坊插件）。",
+  "author": "蓝波大人",
+  "version": "1.0.0",
+  "scope": "gameplay",
+  "api_version": 1,
+  "asset": "",
+  "icon": "icon.png"
+}
